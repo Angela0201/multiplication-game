@@ -2,12 +2,12 @@
 import { ref, computed, watch } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-import HomeView from './components/HomeView.vue'
-import SettingsView from './components/SettingsView.vue'
-import GameView from './components/GameView.vue'
-import GameSessionView from './components/GameSessionView.vue'
-import SaveResultView from './components/SaveResultView.vue'
-import ResultsView from './components/ResultsView.vue'
+import HomeView from './Components/HomeView.vue'
+import SettingsView from './Components/SettingsView.vue'
+import GameView from './Components/GameView.vue'
+import GameSessionView from './Components/GameSessionView.vue'
+import SaveResultView from './Components/SaveResultView.vue'
+import ResultsView from './Components/ResultsView.vue'
 
 const { locale } = useI18n()
 
